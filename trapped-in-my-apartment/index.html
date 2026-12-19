@@ -462,7 +462,7 @@ document.addEventListener('DOMContentLoaded', (event) => {
 </head><body><div id="main">
 <h1>Trapped in My Apartment</h1>
 <p>First Version: 2026-04-11<br>
-Last Update: 2026-12-03<br>
+Last Update: 2026-12-19<br>
 <a href="https://github.com/shaneoc/shane.oconnell.cc/commits/main/trapped-in-my-apartment/index.html">Page History</a></p>
 <h2>Instructions (read this first)</h2>
 <p><strong>If you came here from LinkedIn</strong>, my website contains <a href="../resume.html">a detailed
@@ -4861,13 +4861,13 @@ companies that I was the most interested in, as I had read about their chip
 architectures and felt that they had some innovative ideas. Groq had a method
 of increasing the density of the
 <a href="https://en.wikipedia.org/wiki/Binary_multiplier">multipliers</a> on their chip
-that seemed innovative, while Cerebras was increasing the total size of their
-chip so that they could fit more multipliers onto one chip without increasing
-the density. Both of these approaches seemed like they could improve
-performance. Tenstorrent still seemed appealing because I knew a bunch of the
-people who worked there, however as far as I was aware their architecture
-seemed like it would have a multiplier density that would probably not be any
-better than the multiplier density of a
+by statically scheduling instructions which seemed innovative, while Cerebras
+was increasing the total size of their chip so that they could fit more
+multipliers onto one chip without increasing the density. Both of these
+approaches seemed like they could improve performance. Tenstorrent still seemed
+appealing because I knew a bunch of the people who worked there, however as far
+as I was aware their architecture seemed like it would have a multiplier
+density that would probably not be any better than the multiplier density of a
 <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a>, so it was not as
 clear that there might be a significant performance advantage over the GPUs
 that already existed. Untether had an architecture that involved a memory
@@ -4878,7 +4878,13 @@ it seemed like they were doing something unique at the
 level with memory cells, and I had never worked on an ASIC before, so it was
 not clear to me whether that was a big deal or not. In any case, they had the
 fewest number of people working there that I knew as well as seeming to have
-the least funding, which made me less interested.</p>
+the least funding, which made me less interested. In more recent times I have
+since learned that a major appeal of the Groq and Cerebras chips was also the
+increased amount of on-chip memory, which is particuarly useful for
+accelerating <a href="https://en.wikipedia.org/wiki/Large_language_model">LLMs</a>,
+however I did not realize this at the time, partially because LLMs were not as
+widely known about at the time and had not been implemented by the DLA project
+by the time that I left Intel.</p>
 <p>Unfortunately, even though I felt that the interview went well at Cerebras, I
 did not receive an offer from the company. I did receive a job offer from Groq,
 however this was the company where my manager from Intel PSG, who had removed
